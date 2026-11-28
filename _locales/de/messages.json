@@ -1,0 +1,65 @@
+{
+  "extensionName": {
+    "message": "Spellcheck My Languages"
+  },
+  "extensionDescription": {
+    "message": "Prüft Textfelder mit Ihren Standard-Wörterbüchern statt nur in der Sprache, die eine Website angibt."
+  },
+  "pageTitle": {
+    "message": "Spellcheck My Languages – Einrichtung"
+  },
+  "heading": {
+    "message": "Einrichtung"
+  },
+  "introHeading": {
+    "message": "Was dieses Add-on macht"
+  },
+  "intro1": {
+    "message": "Websites geben eine Sprache an, zum Beispiel `<html lang=\"en\">`. Textfelder übernehmen sie, und Firefox prüft sie dann nur mit diesem einen Wörterbuch."
+  },
+  "intro2": {
+    "message": "Sobald Sie in ein Textfeld klicken, entfernt dieses Add-on dort die Sprache. Firefox prüft das Feld dann mit Ihren Standard-Wörterbüchern, auch mit mehreren Sprachen gleichzeitig."
+  },
+  "setupHeading": {
+    "message": "Standard-Wörterbücher festlegen"
+  },
+  "setupIntro": {
+    "message": "Add-ons können diese Einstellung nicht ändern. Sie legen sie einmal von Hand fest:"
+  },
+  "step1": {
+    "message": "Geben Sie `about:config` in die Adressleiste ein, drücken Sie Enter und bestätigen Sie die Warnung mit „Risiko akzeptieren und fortfahren“."
+  },
+  "step2": {
+    "message": "Suchen Sie nach `spellchecker.dictionary`."
+  },
+  "step3": {
+    "message": "Klicken Sie auf das Stift-Symbol, tragen Sie die Sprachcodes durch Kommas getrennt und ohne Leerzeichen ein, zum Beispiel `de-AT,en-US`, und drücken Sie Enter. Wirkt es nicht sofort, starten Sie Firefox neu."
+  },
+  "step4": {
+    "message": "Prüfen Sie das Ergebnis: Klicken Sie mit der rechten Maustaste in ein Textfeld und öffnen Sie „Sprachen“. Alle Ihre Standard-Wörterbücher sollten angehakt sein."
+  },
+  "codesHeading": {
+    "message": "Sprachcodes"
+  },
+  "codes1": {
+    "message": "Ein Code besteht aus Sprache und Region, wie im Menü „Sprachen“: Deutsch (Österreich) ist `de-AT`, Englisch (Vereinigte Staaten) ist `en-US`, Französisch (Frankreich) ist `fr-FR`."
+  },
+  "codes2": {
+    "message": "Das Menü „Sprachen“ zeigt die installierten Wörterbücher. Über „Wörterbücher hinzufügen…“ installieren Sie dort weitere."
+  },
+  "notesHeading": {
+    "message": "Gut zu wissen"
+  },
+  "note1": {
+    "message": "Firefox Sync überträgt `spellchecker.dictionary` auf Ihre anderen Geräte, wenn Einstellungen synchronisiert werden. Auf jedem Gerät müssen die Wörterbücher installiert sein."
+  },
+  "note2": {
+    "message": "Wählen Sie für eine Website im Menü „Sprachen“ Sprachen aus, merkt sich Firefox diese Auswahl für die Website; sie hat Vorrang vor dem Standard."
+  },
+  "note3": {
+    "message": "Auch Felder, für die eine Website eine eigene Sprache angibt, werden mit Ihren Standard-Wörterbüchern geprüft."
+  },
+  "note4": {
+    "message": "Auf Firefox-eigenen Seiten wie `about:`-Seiten und addons.mozilla.org laufen keine Add-ons."
+  }
+}

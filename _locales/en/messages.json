@@ -1,0 +1,72 @@
+{
+  "extensionName": {
+    "message": "Spellcheck My Languages",
+    "description": "Name of the add-on; not translated"
+  },
+  "extensionDescription": {
+    "message": "Spellchecks text fields with your default dictionaries instead of only the language a website declares.",
+    "description": "Short description in the add-ons manager"
+  },
+  "pageTitle": {
+    "message": "Spellcheck My Languages – Setup",
+    "description": "Title of the options page"
+  },
+  "heading": {
+    "message": "Setup",
+    "description": "Header of the options page"
+  },
+  "introHeading": {
+    "message": "What this add-on does"
+  },
+  "intro1": {
+    "message": "Websites declare a language, for example `<html lang=\"en\">`. Text fields inherit it, and Firefox then checks them with that one dictionary only.",
+    "description": "Text in backticks is shown as code"
+  },
+  "intro2": {
+    "message": "When you click into a text field, this add-on removes that language from the field. Firefox then checks it with your default dictionaries, which can be several languages at once."
+  },
+  "setupHeading": {
+    "message": "Set your default dictionaries"
+  },
+  "setupIntro": {
+    "message": "Add-ons cannot change this setting, so you set it once by hand:"
+  },
+  "step1": {
+    "message": "Type `about:config` into the address bar, press Enter and confirm the warning with “Accept the Risk and Continue”.",
+    "description": "Use the button label of the localized Firefox"
+  },
+  "step2": {
+    "message": "Search for `spellchecker.dictionary`."
+  },
+  "step3": {
+    "message": "Click the pencil icon, enter the language codes separated by commas without spaces, for example `de-AT,en-US`, and press Enter. If nothing changes, restart Firefox."
+  },
+  "step4": {
+    "message": "Check the result: right-click into a text field and open “Languages”. All your default dictionaries should be ticked.",
+    "description": "Use the menu label of the localized Firefox"
+  },
+  "codesHeading": {
+    "message": "Language codes"
+  },
+  "codes1": {
+    "message": "A code consists of language and region, as in the “Languages” menu: German (Austria) is `de-AT`, English (United States) is `en-US`, French (France) is `fr-FR`."
+  },
+  "codes2": {
+    "message": "The “Languages” menu lists the installed dictionaries. Use “Add Dictionaries…” there to install more."
+  },
+  "notesHeading": {
+    "message": "Good to know"
+  },
+  "note1": {
+    "message": "Firefox Sync copies `spellchecker.dictionary` to your other devices if settings are synced. Each device needs the dictionaries installed."
+  },
+  "note2": {
+    "message": "If you pick languages for a website in the “Languages” menu, Firefox remembers that choice for the website, and it takes precedence over the default."
+  },
+  "note3": {
+    "message": "Fields that a website marks with a language of their own are also checked with your default dictionaries."
+  },
+  "note4": {
+    "message": "Add-ons do not run on Firefox’s own pages such as `about:` pages and addons.mozilla.org."
+  }
+}
