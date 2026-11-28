@@ -49,3 +49,23 @@ jobs:
           path: dist/*.xpi
           archive: false
           if-no-files-found: error
+
+  # Submits a tagged version to addons.mozilla.org for review.
+  # Needs the repository secrets AMO_JWT_ISSUER and AMO_JWT_SECRET.
+  publish:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Submit to addons.mozilla.org
+        env:
+          WEB_EXT_API_KEY: ${{ secrets.AMO_JWT_ISSUER }}
+          WEB_EXT_API_SECRET: ${{ secrets.AMO_JWT_SECRET }}
+        # --approval-timeout 0: do not wait for the review, which can take days
+        run: npx --yes "web-ext@${WEB_EXT_VERSION}" sign --channel listed --approval-timeout 0 --artifacts-dir dist --ignore-files ".github/**" ".gitignore" "README.md" "MAINTAINERS.md"

@@ -18,13 +18,21 @@ The options page of the extension shows these steps in English or German, follow
 
 ## Installing
 #### Firefox
-TODO: link to addons.mozilla.org
+https://addons.mozilla.org/en-US/firefox/addon/spellcheck-my-languages/
 
 #### Chrome
 **Chrome is not supported.**
 
-## Building
+## Building and publishing
 Every push and pull request runs `web-ext lint` and `web-ext build` in GitHub Actions. The unsigned XPI is attached to the run as an artifact; load it for testing via `about:debugging#/runtime/this-firefox` → "Load Temporary Add-on…".
+
+To publish a new version:
+
+1. Raise `version` in `manifest.json` and commit.
+2. Tag the commit with the same version and push the tag, for example `git tag -a v1.1 -m "Version 1.1" && git push origin v1.1`.
+3. The workflow checks that tag and manifest version match, builds the add-on and submits it to addons.mozilla.org for review (`web-ext sign --channel listed`). It does not wait for the review.
+
+The submission needs the repository secrets `AMO_JWT_ISSUER` and `AMO_JWT_SECRET` (API credentials from https://addons.mozilla.org/developers/addon/api/key/).
 
 ## License
 Copyright (C) 2026 Armin Fürst
